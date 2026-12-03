@@ -1,9 +1,9 @@
 {
   "id": "shuati",
   "name": "Shuati",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "minAppVersion": "1.5.0",
-  "description": "从本地 Markdown 导入试卷，离线练习、模考和重刷错题。",
+  "description": "Practice Chinese-language question banks from local Markdown files, take timed mock exams, and retry missed questions offline.",
   "author": "tallelella1",
   "isDesktopOnly": false
 }
